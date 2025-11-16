@@ -1,0 +1,2 @@
+# Smiley
+Laravel Project
